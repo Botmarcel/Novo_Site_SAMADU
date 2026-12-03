@@ -1,0 +1,6 @@
+{
+  "name": "Samadu Massas Artesanais",
+  "description": "Massas caseiras e casquinhas artesanais feitas com carinho em Jundiaí desde 1990: Barquetes assadas, Canudos fritos e Cannoli Samadu para festas, eventos e alta gastronomia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

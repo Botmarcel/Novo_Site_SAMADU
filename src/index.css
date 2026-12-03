@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-espresso-dark: #231C18;
+  --color-cream-bg: #FAF8F5;
+  --color-outline: #8f706d;
+  --color-surface: #fff8f5;
+  --color-crust-light: #F5E8D3;
+  --color-on-secondary-container: #724800;
+  --color-surface-container: #faebe4;
+  --color-primary: #920012;
+  --color-on-background: #211a16;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-tint: #b81d24;
+  --color-surface-container-low: #fff1ea;
+  --color-surface-container-high: #f4e5de;
+  --color-on-tertiary-container: #b2e5b6;
+  --color-on-primary-fixed-variant: #930012;
+  --color-on-surface-variant: #5b403e;
+  --color-error-container: #ffdad6;
+  --color-pistachio-accent: #5E8C61;
+  --color-surface-container-highest: #eee0d9;
+  --color-on-error: #ffffff;
+  --color-on-secondary-fixed-variant: #643f00;
+  --color-tertiary: #22502d;
+  --color-error: #ba1a1a;
+  --color-inverse-on-surface: #fceee7;
+  --color-on-secondary: #ffffff;
+  --color-surface-dim: #e5d7d1;
+  --color-primary-container: #b81d24;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary-container: #ffccc8;
+  --color-tertiary-fixed: #bcefc0;
+  --color-tertiary-container: #3a6843;
+  --color-secondary-fixed-dim: #ffb95a;
+  --color-primary-fixed: #ffdad7;
+  --color-on-primary-fixed: #410004;
+  --color-crust-gold: #E29D3A;
+  --color-border-warm: #E7E0D6;
+  --color-warm: #E7E0D6;
+  --color-background: #fff8f5;
+  --color-on-error-container: #93000a;
+  --color-surface-bright: #fff8f5;
+  --color-on-primary: #ffffff;
+  --color-secondary: #845400;
+  --color-on-secondary-fixed: #2a1800;
+  --color-outline-variant: #e3beba;
+  --color-inverse-surface: #372f2a;
+  --color-secondary-fixed: #ffddb6;
+  --color-parchment-surface: #F3EFEA;
+  --color-surface-variant: #eee0d9;
+  --color-on-surface: #211a16;
+  --color-primary-fixed-dim: #ffb3ad;
+  --color-on-tertiary-fixed-variant: #22502d;
+  --color-on-tertiary-fixed: #00210a;
+  --color-tertiary-fixed-dim: #a0d3a5;
+  --color-secondary-container: #feb550;
+  --color-inverse-primary: #ffb3ad;
+  --color-terracotta: #9C4221;
+
+  /* Typography */
+  --font-headline-sm: "Newsreader", Georgia, serif;
+  --font-headline-md: "Newsreader", Georgia, serif;
+  --font-headline-lg: "Newsreader", Georgia, serif;
+  --font-headline-lg-mobile: "Newsreader", Georgia, serif;
+  --font-display-hero: "Newsreader", Georgia, serif;
+  --font-display-hero-mobile: "Newsreader", Georgia, serif;
+  --font-body-lg: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body-md: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body-sm: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label-lg: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label-md: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label-tag: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title-lg: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title-md: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Custom Text Scale */
+  --text-display-hero: 3.5rem;
+  --text-display-hero--line-height: 4rem;
+  --text-display-hero--letter-spacing: -0.02em;
+  --text-display-hero--font-weight: 600;
+
+  --text-headline-lg: 2.5rem;
+  --text-headline-lg--line-height: 3rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 2.25rem;
+  --text-headline-md--font-weight: 500;
+
+  --text-headline-sm: 1.375rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm--font-weight: 500;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.25rem;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.02em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.04em;
+  --text-label-md--font-weight: 600;
+
+  --text-label-tag: 0.6875rem;
+  --text-label-tag--line-height: 0.875rem;
+  --text-label-tag--letter-spacing: 0.08em;
+  --text-label-tag--font-weight: 700;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    background-color: #fff8f5;
+    color: #211a16;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    user-select: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
